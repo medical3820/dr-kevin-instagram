@@ -74,3 +74,4 @@ CR21_one_bad_night  media_id=17912597574596106  comment=ok  2026-11-26T20:10:41Z
 TR23_hand_moisturizer  media_id=18137453350708841  comment=ok  2026-11-27T02:50:46Z
 CR22_car_side_window  media_id=17947504530375679  comment=ok  2026-11-27T21:13:00Z
 CR25_soap_vs_sanitizer  media_id=18127259858319492  comment=ok  2026-11-28T19:59:29Z
+TR41_us_visitors_buy_top10  media_id=18417924388091141  comment=ok  2026-11-29T01:15:20Z
