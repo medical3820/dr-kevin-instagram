@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-30T02:58Z",
+ "collected_at": "2026-11-30T10:33Z",
  "errors": {
   "views": "HTTP 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18013313189971759' does not exist, cannot be loaded due to missing permissions, or does not suppor",
   "reach": "HTTP 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18013313189971759' does not exist, cannot be loaded due to missing permissions, or does not suppor",
@@ -492,29 +492,29 @@
    "folder": "CR19_skin_injections_glow",
    "media_id": "17950239807368127",
    "published": "2026-11-29T17:12:21Z",
-   "views": 203,
-   "reach": 179,
+   "views": 257,
+   "reach": 226,
    "likes": 1,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6562,
-   "ig_reels_video_view_total_time": 1194448,
-   "reels_skip_rate": 59.8
+   "ig_reels_avg_watch_time": 7578,
+   "ig_reels_video_view_total_time": 1765696,
+   "reels_skip_rate": 55.8
   },
   {
    "folder": "TR24_silicone_scar_gel",
    "media_id": "18180954016451466",
    "published": "2026-11-29T23:08:54Z",
-   "views": 170,
-   "reach": 156,
+   "views": 347,
+   "reach": 306,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 4119,
-   "ig_reels_video_view_total_time": 634414,
-   "reels_skip_rate": 58.3
+   "ig_reels_avg_watch_time": 4715,
+   "ig_reels_video_view_total_time": 1414550,
+   "reels_skip_rate": 52.7
   }
  ]
 }

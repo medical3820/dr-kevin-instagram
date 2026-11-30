@@ -1,4 +1,4 @@
-# 릴스 인사이트 (API, 2026-11-30T02:58Z)
+# 릴스 인사이트 (API, 2026-11-30T10:33Z)
 
 | 릴스 | 발행 | 조회 | 도달 | 평균 시청 | 3초 건너뛰기 | 좋아요 | 저장 | 공유 |
 |---|---|---|---|---|---|---|---|---|
@@ -36,8 +36,8 @@
 | CR22_car_side_window | 2026-11-27 | 175 | 144 | 6.9초 | 56.3% | 0 | 0 | 0 |
 | CR25_soap_vs_sanitizer | 2026-11-28 | 359 | 342 | 2.6초 | 80.1% | 0 | 0 | 0 |
 | TR41_us_visitors_buy_top10 | 2026-11-29 | 196 | 190 | 3.4초 | 80.2% | 0 | 0 | 0 |
-| CR19_skin_injections_glow | 2026-11-29 | 203 | 179 | 6.6초 | 59.8% | 1 | 1 | 0 |
-| TR24_silicone_scar_gel | 2026-11-29 | 170 | 156 | 4.1초 | 58.3% | 0 | 0 | 0 |
+| CR19_skin_injections_glow | 2026-11-29 | 257 | 226 | 7.6초 | 55.8% | 1 | 1 | 0 |
+| TR24_silicone_scar_gel | 2026-11-29 | 347 | 306 | 4.7초 | 52.7% | 0 | 0 | 0 |
 
 지표 오류(첫 번째만):
 - views: HTTP 400 {"error":{"message":"Unsupported get request. Object with ID '18013313189971759' does not exist, cannot be loaded due to missing permissions, or does not suppor

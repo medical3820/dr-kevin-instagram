@@ -1,51 +1,47 @@
 {
- "collected_at": "2026-11-30T03:00Z",
+ "collected_at": "2026-11-30T10:35Z",
  "profile": {
   "username": "dr.kevin.kim",
-  "followers_count": 1465,
+  "followers_count": 1466,
   "follows_count": 5,
   "media_count": 61,
   "id": "27090417380634133"
  },
  "account": {
   "최근 14일": {
-   "reach": 7933,
-   "views": 10297,
-   "accounts_engaged": 193,
-   "total_interactions": 269,
+   "reach": 7230,
+   "views": 9160,
+   "accounts_engaged": 146,
+   "total_interactions": 208,
    "profile_links_taps": 0,
    "follows_and_unfollows": {
     "total": null,
     "by": {
-     "FOLLOWER": 128,
-     "NON_FOLLOWER": 126
+     "FOLLOWER": 105,
+     "NON_FOLLOWER": 114
     }
    },
-   "saves": 67,
-   "shares": 15
+   "saves": 53,
+   "shares": 13
   },
   "그 전 14일": {
-   "reach": 25003,
-   "views": 30516,
-   "accounts_engaged": 770,
-   "total_interactions": 1022,
+   "reach": 25707,
+   "views": 31856,
+   "accounts_engaged": 822,
+   "total_interactions": 1083,
    "profile_links_taps": 0,
    "follows_and_unfollows": {
     "total": null,
     "by": {
-     "FOLLOWER": 85,
-     "NON_FOLLOWER": 220
+     "FOLLOWER": 106,
+     "NON_FOLLOWER": 211
     }
    },
-   "saves": 239,
-   "shares": 105
+   "saves": 253,
+   "shares": 107
   }
  },
  "follower_daily": [
-  [
-   "2026-11-01T07",
-   4
-  ],
   [
    "2026-11-02T08",
    2
@@ -156,6 +152,10 @@
   ],
   [
    "2026-11-29T08",
+   0
+  ],
+  [
+   "2026-11-30T08",
    0
   ]
  ],
@@ -601,32 +601,7 @@
    ]
   ]
  },
- "online_followers": {
-  "0": 123,
-  "1": 124,
-  "2": 124,
-  "3": 135,
-  "4": 140,
-  "5": 147,
-  "6": 163,
-  "7": 146,
-  "8": 142,
-  "9": 140,
-  "10": 130,
-  "11": 136,
-  "12": 109,
-  "13": 122,
-  "14": 117,
-  "15": 126,
-  "16": 150,
-  "17": 141,
-  "18": 156,
-  "19": 158,
-  "20": 151,
-  "21": 151,
-  "22": 143,
-  "23": 140
- },
+ "online_followers": {},
  "media": [
   {
    "id": "18180954016451466",
@@ -635,14 +610,14 @@
    "folder": "TR24_silicone_scar_gel",
    "first_line": "does silicone scar gel actually work?",
    "permalink": "https://www.instagram.com/reel/DgV-X8azCX0/",
-   "views": 170,
-   "reach": 156,
+   "views": 347,
+   "reach": 306,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 4119,
-   "reels_skip_rate": 58.3
+   "ig_reels_avg_watch_time": 4715,
+   "reels_skip_rate": 52.7
   },
   {
    "id": "17950239807368127",
@@ -651,14 +626,14 @@
    "folder": "CR19_skin_injections_glow",
    "first_line": "do skin injections make skin firmer?",
    "permalink": "https://www.instagram.com/reel/DgVVkKnv1YF/",
-   "views": 203,
-   "reach": 179,
+   "views": 257,
+   "reach": 226,
    "likes": 1,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6562,
-   "reels_skip_rate": 59.8
+   "ig_reels_avg_watch_time": 7578,
+   "reels_skip_rate": 55.8
   },
   {
    "id": "18417924388091141",
@@ -860,7 +835,7 @@
    "first_line": "is hypochlorous acid mist worth it for your face?",
    "permalink": "https://www.instagram.com/p/Dfu4iEJlmDG/",
    "views": 79,
-   "reach": 46,
+   "reach": 47,
    "likes": 2,
    "comments": 1,
    "saved": 0,
@@ -1148,7 +1123,7 @@
    "first_line": "are the dots on my nose blackheads or sebaceous filaments?",
    "permalink": "https://www.instagram.com/p/De-BnToGUTN/",
    "views": 61,
-   "reach": 46,
+   "reach": 47,
    "likes": 2,
    "comments": 1,
    "saved": 0,
