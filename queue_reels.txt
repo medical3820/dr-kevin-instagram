@@ -60,3 +60,4 @@ TR41_us_visitors_buy_top10
 TR43_winter_flaky_face_paper
 TR42_niacinamide_percent_paper
 TR44_milk_acne_paper
+TR45_melasma_trip_sessions
