@@ -59,3 +59,6 @@ TR39_carry_on_haul
 CR33_milk_acne
 TR40_us_vs_korea_filters
 TR41_us_visitors_buy_top10
+TR43_winter_flaky_face_paper
+TR42_niacinamide_percent_paper
+TR44_milk_acne_paper
