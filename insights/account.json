@@ -1,55 +1,47 @@
 {
- "collected_at": "2026-11-28T02:15Z",
+ "collected_at": "2026-11-30T03:00Z",
  "profile": {
   "username": "dr.kevin.kim",
-  "followers_count": 1472,
+  "followers_count": 1465,
   "follows_count": 5,
-  "media_count": 59,
+  "media_count": 61,
   "id": "27090417380634133"
  },
  "account": {
   "최근 14일": {
-   "reach": 9218,
-   "views": 13111,
-   "accounts_engaged": 306,
-   "total_interactions": 462,
+   "reach": 7933,
+   "views": 10297,
+   "accounts_engaged": 193,
+   "total_interactions": 269,
    "profile_links_taps": 0,
    "follows_and_unfollows": {
     "total": null,
     "by": {
-     "FOLLOWER": 175,
-     "NON_FOLLOWER": 147
+     "FOLLOWER": 128,
+     "NON_FOLLOWER": 126
     }
    },
-   "saves": 127,
-   "shares": 42
+   "saves": 67,
+   "shares": 15
   },
   "그 전 14일": {
-   "reach": 23270,
-   "views": 28104,
-   "accounts_engaged": 679,
-   "total_interactions": 858,
+   "reach": 25003,
+   "views": 30516,
+   "accounts_engaged": 770,
+   "total_interactions": 1022,
    "profile_links_taps": 0,
    "follows_and_unfollows": {
     "total": null,
     "by": {
-     "FOLLOWER": 41,
-     "NON_FOLLOWER": 227
+     "FOLLOWER": 85,
+     "NON_FOLLOWER": 220
     }
    },
-   "saves": 183,
-   "shares": 78
+   "saves": 239,
+   "shares": 105
   }
  },
  "follower_daily": [
-  [
-   "2026-10-30T07",
-   0
-  ],
-  [
-   "2026-10-31T07",
-   2
-  ],
   [
    "2026-11-01T07",
    4
@@ -156,6 +148,14 @@
   ],
   [
    "2026-11-27T08",
+   1
+  ],
+  [
+   "2026-11-28T08",
+   2
+  ],
+  [
+   "2026-11-29T08",
    0
   ]
  ],
@@ -163,11 +163,11 @@
   "country": [
    [
     "IN",
-    542
+    537
    ],
    [
     "KR",
-    292
+    291
    ],
    [
     "US",
@@ -179,7 +179,7 @@
    ],
    [
     "BD",
-    69
+    70
    ],
    [
     "ID",
@@ -199,11 +199,11 @@
    ],
    [
     "BR",
-    13
+    12
    ],
    [
     "MA",
-    12
+    11
    ],
    [
     "VN",
@@ -211,7 +211,7 @@
    ],
    [
     "NG",
-    11
+    10
    ],
    [
     "TZ",
@@ -234,11 +234,15 @@
     9
    ],
    [
-    "TR",
-    8
+    "SY",
+    7
    ],
    [
     "IQ",
+    7
+   ],
+   [
+    "TR",
     7
    ],
    [
@@ -246,15 +250,7 @@
     6
    ],
    [
-    "SY",
-    6
-   ],
-   [
     "UA",
-    5
-   ],
-   [
-    "EG",
     5
    ],
    [
@@ -270,6 +266,14 @@
     5
    ],
    [
+    "TN",
+    5
+   ],
+   [
+    "EG",
+    4
+   ],
+   [
     "AE",
     4
    ],
@@ -279,10 +283,6 @@
    ],
    [
     "TJ",
-    4
-   ],
-   [
-    "TN",
     4
    ],
    [
@@ -314,7 +314,7 @@
     2
    ],
    [
-    "JP",
+    "RU",
     2
    ],
    [
@@ -345,11 +345,11 @@
   "age": [
    [
     "25-34",
-    511
+    508
    ],
    [
     "18-24",
-    431
+    429
    ],
    [
     "35-44",
@@ -361,7 +361,7 @@
    ],
    [
     "13-17",
-    102
+    100
    ],
    [
     "55-64",
@@ -375,15 +375,15 @@
   "gender": [
    [
     "U",
-    948
+    946
    ],
    [
     "M",
-    303
+    300
    ],
    [
     "F",
-    218
+    216
    ]
   ]
  },
@@ -601,8 +601,97 @@
    ]
   ]
  },
- "online_followers": {},
+ "online_followers": {
+  "0": 123,
+  "1": 124,
+  "2": 124,
+  "3": 135,
+  "4": 140,
+  "5": 147,
+  "6": 163,
+  "7": 146,
+  "8": 142,
+  "9": 140,
+  "10": 130,
+  "11": 136,
+  "12": 109,
+  "13": 122,
+  "14": 117,
+  "15": 126,
+  "16": 150,
+  "17": 141,
+  "18": 156,
+  "19": 158,
+  "20": 151,
+  "21": 151,
+  "22": 143,
+  "23": 140
+ },
  "media": [
+  {
+   "id": "18180954016451466",
+   "date": "2026-11-29",
+   "kind": "R",
+   "folder": "TR24_silicone_scar_gel",
+   "first_line": "does silicone scar gel actually work?",
+   "permalink": "https://www.instagram.com/reel/DgV-X8azCX0/",
+   "views": 170,
+   "reach": 156,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4119,
+   "reels_skip_rate": 58.3
+  },
+  {
+   "id": "17950239807368127",
+   "date": "2026-11-29",
+   "kind": "R",
+   "folder": "CR19_skin_injections_glow",
+   "first_line": "do skin injections make skin firmer?",
+   "permalink": "https://www.instagram.com/reel/DgVVkKnv1YF/",
+   "views": 203,
+   "reach": 179,
+   "likes": 1,
+   "comments": 1,
+   "saved": 1,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6562,
+   "reels_skip_rate": 59.8
+  },
+  {
+   "id": "18417924388091141",
+   "date": "2026-11-29",
+   "kind": "R",
+   "folder": "TR41_us_visitors_buy_top10",
+   "first_line": "What do Americans actually buy in Korea?",
+   "permalink": "https://www.instagram.com/reel/DgToCdxTbiQ/",
+   "views": 196,
+   "reach": 190,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 3377,
+   "reels_skip_rate": 80.2
+  },
+  {
+   "id": "18127259858319492",
+   "date": "2026-11-28",
+   "kind": "R",
+   "folder": "CR25_soap_vs_sanitizer",
+   "first_line": "soap or hand sanitizer: which is harder on your hands?",
+   "permalink": "https://www.instagram.com/reel/DgTD47ANQAs/",
+   "views": 359,
+   "reach": 342,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 2605,
+   "reels_skip_rate": 80.1
+  },
   {
    "id": "17947504530375679",
    "date": "2026-11-27",
@@ -610,14 +699,14 @@
    "folder": "CR22_car_side_window",
    "first_line": "do you need sunscreen in the car?",
    "permalink": "https://www.instagram.com/reel/DgQnggcqnD0/",
-   "views": 64,
-   "reach": 57,
+   "views": 175,
+   "reach": 144,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6853,
-   "reels_skip_rate": 61.4
+   "ig_reels_avg_watch_time": 6889,
+   "reels_skip_rate": 56.3
   },
   {
    "id": "18137453350708841",
@@ -627,12 +716,12 @@
    "first_line": "washing your hands 15 times a day?",
    "permalink": "https://www.instagram.com/reel/DgOpZOpqDDf/",
    "views": 145,
-   "reach": 133,
+   "reach": 134,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 4415,
+   "ig_reels_avg_watch_time": 4417,
    "reels_skip_rate": 67.9
   },
   {
@@ -643,12 +732,12 @@
    "first_line": "does one bad night show on your face?",
    "permalink": "https://www.instagram.com/reel/DgN7mEjRvnH/",
    "views": 169,
-   "reach": 141,
+   "reach": 142,
    "likes": 1,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5308,
+   "ig_reels_avg_watch_time": 5301,
    "reels_skip_rate": 67.8
   },
   {
@@ -658,14 +747,14 @@
    "folder": "CR20_chocolate_acne",
    "first_line": "does chocolate cause acne?",
    "permalink": "https://www.instagram.com/reel/DgLNxgBMlxL/",
-   "views": 610,
-   "reach": 522,
+   "views": 613,
+   "reach": 524,
    "likes": 2,
    "comments": 1,
    "saved": 2,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5800,
-   "reels_skip_rate": 68.1
+   "ig_reels_avg_watch_time": 5843,
+   "reels_skip_rate": 68.2
   },
   {
    "id": "18115035121886245",
@@ -674,14 +763,14 @@
    "folder": "CR15_sleep_wrinkles",
    "first_line": "do sleep lines count as wrinkles?",
    "permalink": "https://www.instagram.com/reel/DgGIg3QDDEf/",
-   "views": 1321,
+   "views": 1323,
    "reach": 1154,
    "likes": 11,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 8748,
-   "reels_skip_rate": 36.8
+   "ig_reels_avg_watch_time": 8735,
+   "reels_skip_rate": 36.9
   },
   {
    "id": "17880362214574012",
@@ -690,14 +779,14 @@
    "folder": "CR14_ice_water_pores",
    "first_line": "does ice water close your pores?",
    "permalink": "https://www.instagram.com/reel/DgDc9I5jWp1/",
-   "views": 1451,
-   "reach": 1221,
+   "views": 1453,
+   "reach": 1222,
    "likes": 5,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 8873,
-   "reels_skip_rate": 37.3
+   "ig_reels_avg_watch_time": 8869,
+   "reels_skip_rate": 37.4
   },
   {
    "id": "18137203999740468",
@@ -706,8 +795,8 @@
    "folder": "C36_salicylic_acid_evidence",
    "first_line": "does salicylic acid actually work for acne?",
    "permalink": "https://www.instagram.com/p/DgBDoisG8AV/",
-   "views": 18,
-   "reach": 9,
+   "views": 24,
+   "reach": 12,
    "likes": 0,
    "comments": 1,
    "saved": 0,
@@ -738,7 +827,7 @@
    "folder": "C35_sunscreen_amount",
    "first_line": "how much sunscreen is enough?",
    "permalink": "https://www.instagram.com/p/Df274-Fj85E/",
-   "views": 56,
+   "views": 57,
    "reach": 26,
    "likes": 1,
    "comments": 1,
@@ -754,14 +843,14 @@
    "folder": "CR18_melasma_sessions",
    "first_line": "can one laser session clear melasma?",
    "permalink": "https://www.instagram.com/reel/Df0DFw6HDFi/",
-   "views": 279,
-   "reach": 253,
+   "views": 280,
+   "reach": 254,
    "likes": 4,
    "comments": 3,
    "saved": 2,
    "shares": 0,
-   "ig_reels_avg_watch_time": 4948,
-   "reels_skip_rate": 65.2
+   "ig_reels_avg_watch_time": 4931,
+   "reels_skip_rate": 65.4
   },
   {
    "id": "18110643011211523",
@@ -770,8 +859,8 @@
    "folder": "C34_hypochlorous_mist",
    "first_line": "is hypochlorous acid mist worth it for your face?",
    "permalink": "https://www.instagram.com/p/Dfu4iEJlmDG/",
-   "views": 77,
-   "reach": 44,
+   "views": 79,
+   "reach": 46,
    "likes": 2,
    "comments": 1,
    "saved": 0,
@@ -786,13 +875,13 @@
    "folder": "OY_basics_part1",
    "first_line": "shopping for skincare in Korea and don't know where to start?",
    "permalink": "https://www.instagram.com/reel/DftKa1tglCB/",
-   "views": 916,
+   "views": 917,
    "reach": 749,
    "likes": 15,
    "comments": 1,
    "saved": 11,
    "shares": 4,
-   "ig_reels_avg_watch_time": 7477,
+   "ig_reels_avg_watch_time": 7467,
    "reels_skip_rate": 54.6
   },
   {
@@ -818,13 +907,13 @@
    "folder": "CR13_vitamin_c_color",
    "first_line": "has your vitamin C serum gone off?",
    "permalink": "https://www.instagram.com/reel/DfnJWK6DJYH/",
-   "views": 1299,
-   "reach": 1095,
+   "views": 1300,
+   "reach": 1096,
    "likes": 20,
    "comments": 7,
    "saved": 11,
    "shares": 7,
-   "ig_reels_avg_watch_time": 8351,
+   "ig_reels_avg_watch_time": 8362,
    "reels_skip_rate": 45.9
   },
   {
@@ -978,14 +1067,14 @@
    "folder": "TT01_shaving_bumps",
    "first_line": "those red bumps after shaving aren't pimples",
    "permalink": "https://www.instagram.com/reel/DfSHsHMDxt_/",
-   "views": 1409,
-   "reach": 1240,
+   "views": 1411,
+   "reach": 1242,
    "likes": 6,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 8278,
-   "reels_skip_rate": 32.2
+   "ig_reels_avg_watch_time": 8273,
+   "reels_skip_rate": 32.1
   },
   {
    "id": "18118918142587571",
@@ -1010,13 +1099,13 @@
    "folder": "CR10_sunscreen_missed_spot",
    "first_line": "which spot does your sunscreen miss?",
    "permalink": "https://www.instagram.com/reel/DfKi_hylUkK/",
-   "views": 1457,
+   "views": 1458,
    "reach": 1292,
    "likes": 22,
    "comments": 1,
    "saved": 5,
    "shares": 2,
-   "ig_reels_avg_watch_time": 11089,
+   "ig_reels_avg_watch_time": 11082,
    "reels_skip_rate": 23.5
   },
   {
@@ -1026,14 +1115,14 @@
    "folder": "CR09_pimple_patch",
    "first_line": "does a pimple patch work on every spot?",
    "permalink": "https://www.instagram.com/reel/DfCwKL_n1Y9/",
-   "views": 1453,
-   "reach": 1231,
+   "views": 1456,
+   "reach": 1234,
    "likes": 11,
    "comments": 1,
    "saved": 3,
    "shares": 1,
-   "ig_reels_avg_watch_time": 12590,
-   "reels_skip_rate": 33.1
+   "ig_reels_avg_watch_time": 12563,
+   "reels_skip_rate": 33.3
   },
   {
    "id": "18092646305695460",
@@ -1059,7 +1148,7 @@
    "first_line": "are the dots on my nose blackheads or sebaceous filaments?",
    "permalink": "https://www.instagram.com/p/De-BnToGUTN/",
    "views": 61,
-   "reach": 45,
+   "reach": 46,
    "likes": 2,
    "comments": 1,
    "saved": 0,
@@ -1827,7 +1916,7 @@
    "first_line": "Do pores actually open and close? No—pores are normal openings in the ",
    "permalink": "https://www.instagram.com/p/DcyO5xnEur6/",
    "views": 95,
-   "reach": 43,
+   "reach": 44,
    "likes": 44,
    "comments": 1,
    "saved": 0,
@@ -1892,7 +1981,7 @@
    "permalink": "https://www.instagram.com/p/DcTgKD5Dnsm/",
    "views": 588,
    "reach": 556,
-   "likes": 214,
+   "likes": 213,
    "comments": 5,
    "saved": 0,
    "shares": 0,
