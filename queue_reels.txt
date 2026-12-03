@@ -48,9 +48,7 @@ CR28_niacinamide_percent
 TR35_korea_tax_refund
 TR41_us_visitors_buy_top10
 TR43_winter_flaky_face_paper
-TR46_salmon_dna_evidence
 TR42_niacinamide_percent_paper
-TR45_melasma_trip_sessions
 TR44_milk_acne_paper
 CR34_red_light_mask
 CR35_toxin_dose
