@@ -52,3 +52,5 @@ TR46_salmon_dna_evidence
 TR42_niacinamide_percent_paper
 TR45_melasma_trip_sessions
 TR44_milk_acne_paper
+CR34_red_light_mask
+CR35_toxin_dose
