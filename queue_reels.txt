@@ -49,15 +49,6 @@ TR35_korea_tax_refund
 TR41_us_visitors_buy_top10
 TR43_winter_flaky_face_paper
 TR46_salmon_dna_evidence
-CR29_barrier_repair_time
 TR42_niacinamide_percent_paper
-CR30_winter_flaky_face
 TR45_melasma_trip_sessions
-CR31_retinol_push_or_stop
 TR44_milk_acne_paper
-TR37_pa_rating
-CR32_sugar_acne
-TR38_flight_dry_skin
-CR33_milk_acne
-TR39_carry_on_haul
-TR40_us_vs_korea_filters
