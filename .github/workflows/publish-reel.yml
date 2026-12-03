@@ -1,7 +1,7 @@
 name: Publish reel
 
 # 릴스 전용.
-# 예약: 30분마다 queue_reels.txt 를 보고, post.json 의 publish_at 이 지난 항목을 1편 발행한다.
+# 예약: 10분마다(2026-12-03~, GitHub이 대부분 건너뛰어 하루 1번꼴로만 돌았음) queue_reels.txt 를 보고, post.json 의 publish_at 이 지난 항목을 1편 발행한다.
 #       publish_at 이 없는 항목은 예약 실행으로는 절대 발행되지 않는다(버튼으로만).
 # 수동: Run workflow — folder 를 비우면 publish_at 과 무관하게 대기열 맨 위 항목.
 # 캐러셀(queue.txt)·한 장짜리(queue_single.txt)와 대기열이 분리돼 있다.
@@ -19,7 +19,7 @@ on:
         default: "false"
   schedule:
     # GitHub 예약 실행은 실제로 1~4시간씩 밀리기도 한다 — 정시 발행이 아니라 "그날 안에" 발행으로 볼 것
-    - cron: "17,47 * * * *"
+    - cron: "7,17,27,37,47,57 * * * *"
 
 permissions:
   contents: write
