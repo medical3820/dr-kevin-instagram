@@ -6,7 +6,6 @@
 # 발행이 끝난 항목은 published.txt 에 자동 기록되고 다음 실행 때 건너뜁니다.
 # 새 릴스: posts/<폴더>/ 에 video.mp4 · cover.jpg · post.json 을 넣고 이 파일 맨 아래에 폴더명 추가.
 # 간격 메모: CR01은 캐러셀 C28과 3일 이상, CR02는 C31과 3일 이상 띄울 것.
-
 # CR03_visible_light — 2026-10-10~11 중복 발행 사고로 대기열에서 제거
 CR05_half_sunscreen
 G01_seoul_clinic_menu
@@ -47,18 +46,18 @@ TR26_flushing_vs_rosacea
 CR27_glutathione_cream
 CR28_niacinamide_percent
 TR35_korea_tax_refund
-CR29_barrier_repair_time
-CR30_winter_flaky_face
-TR37_pa_rating
-CR31_retinol_push_or_stop
-TR38_flight_dry_skin
-CR32_sugar_acne
-TR39_carry_on_haul
-CR33_milk_acne
-TR40_us_vs_korea_filters
 TR41_us_visitors_buy_top10
 TR43_winter_flaky_face_paper
-TR42_niacinamide_percent_paper
-TR44_milk_acne_paper
-TR45_melasma_trip_sessions
 TR46_salmon_dna_evidence
+CR29_barrier_repair_time
+TR42_niacinamide_percent_paper
+CR30_winter_flaky_face
+TR45_melasma_trip_sessions
+CR31_retinol_push_or_stop
+TR44_milk_acne_paper
+TR37_pa_rating
+CR32_sugar_acne
+TR38_flight_dry_skin
+CR33_milk_acne
+TR39_carry_on_haul
+TR40_us_vs_korea_filters
