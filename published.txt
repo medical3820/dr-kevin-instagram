@@ -80,3 +80,4 @@ TR24_silicone_scar_gel  media_id=18180954016451466  comment=ok  2026-11-29T23:08
 CR27_glutathione_cream  media_id=18076485938494853  comment=ok  2026-11-30T15:19:40Z
 TR26_flushing_vs_rosacea  media_id=17958520875038057  comment=ok  2026-12-01T06:08:29Z
 CR28_niacinamide_percent  media_id=18124038415958412  comment=ok  2026-12-02T02:12:54Z
+TR35_korea_tax_refund  media_id=18138396649769648  comment=ok  2026-12-03T00:23:55Z
