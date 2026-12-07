@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-07T09:51Z",
+ "collected_at": "2026-12-07T10:32Z",
  "errors": {
   "views": "HTTP 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18013313189971759' does not exist, cannot be loaded due to missing permissions, or does not suppor",
   "reach": "HTTP 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18013313189971759' does not exist, cannot be loaded due to missing permissions, or does not suppor",
@@ -619,14 +619,14 @@
    "media_id": "18118998866160094",
    "published": "2026-12-05T21:13:53Z",
    "views": 1938,
-   "reach": 1491,
+   "reach": 1493,
    "likes": 11,
    "comments": 1,
    "saved": 10,
    "shares": 4,
-   "ig_reels_avg_watch_time": 9808,
-   "ig_reels_video_view_total_time": 15291806,
-   "reels_skip_rate": 45.3
+   "ig_reels_avg_watch_time": 9802,
+   "ig_reels_video_view_total_time": 15292379,
+   "reels_skip_rate": 45.4
   },
   {
    "folder": "TR46_salmon_dna_evidence",
@@ -646,15 +646,15 @@
    "folder": "CR34_red_light_mask",
    "media_id": "18103267373105002",
    "published": "2026-12-06T18:55:55Z",
-   "views": 426,
-   "reach": 369,
+   "views": 469,
+   "reach": 403,
    "likes": 0,
    "comments": 1,
    "saved": 2,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5718,
-   "ig_reels_video_view_total_time": 2087375,
-   "reels_skip_rate": 70.4
+   "ig_reels_avg_watch_time": 5525,
+   "ig_reels_video_view_total_time": 2204496,
+   "reels_skip_rate": 69.6
   }
  ]
 }

@@ -1,4 +1,4 @@
-# 릴스 인사이트 (API, 2026-12-07T09:51Z)
+# 릴스 인사이트 (API, 2026-12-07T10:32Z)
 
 | 릴스 | 발행 | 조회 | 도달 | 평균 시청 | 3초 건너뛰기 | 좋아요 | 저장 | 공유 |
 |---|---|---|---|---|---|---|---|---|
@@ -45,9 +45,9 @@
 | TR43_winter_flaky_face_paper | 2026-12-04 | 574 | 509 | 6.4초 | 49.2% | 1 | 2 | 0 |
 | TR42_niacinamide_percent_paper | 2026-12-04 | 1224 | 1013 | 7.1초 | 63.5% | 7 | 2 | 0 |
 | TR45_melasma_trip_sessions | 2026-12-05 | 485 | 456 | 2.7초 | 76.3% | 1 | 0 | 0 |
-| TR44_milk_acne_paper | 2026-12-05 | 1938 | 1491 | 9.8초 | 45.3% | 11 | 10 | 4 |
+| TR44_milk_acne_paper | 2026-12-05 | 1938 | 1493 | 9.8초 | 45.4% | 11 | 10 | 4 |
 | TR46_salmon_dna_evidence | 2026-12-06 | 824 | 743 | 4.4초 | 55% | 7 | 1 | 8 |
-| CR34_red_light_mask | 2026-12-06 | 426 | 369 | 5.7초 | 70.4% | 0 | 2 | 0 |
+| CR34_red_light_mask | 2026-12-06 | 469 | 403 | 5.5초 | 69.6% | 0 | 2 | 0 |
 
 지표 오류(첫 번째만):
 - views: HTTP 400 {"error":{"message":"Unsupported get request. Object with ID '18013313189971759' does not exist, cannot be loaded due to missing permissions, or does not suppor
