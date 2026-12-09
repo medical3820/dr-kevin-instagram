@@ -88,3 +88,4 @@ TR44_milk_acne_paper  media_id=18118998866160094  comment=ok  2026-12-05T21:13:5
 TR46_salmon_dna_evidence  media_id=18084482123453632  comment=ok  2026-12-06T02:25:07Z
 CR34_red_light_mask  media_id=18103267373105002  comment=ok  2026-12-06T18:55:55Z
 CR35_toxin_dose  media_id=18148637068606565  comment=ok  2026-12-08T20:47:34Z
+CR32_sugar_acne_paper  media_id=18141575416644661  comment=ok  2026-12-09T19:03:11Z
