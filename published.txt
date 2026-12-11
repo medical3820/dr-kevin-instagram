@@ -90,3 +90,4 @@ CR34_red_light_mask  media_id=18103267373105002  comment=ok  2026-12-06T18:55:55
 CR35_toxin_dose  media_id=18148637068606565  comment=ok  2026-12-08T20:47:34Z
 CR32_sugar_acne_paper  media_id=18141575416644661  comment=ok  2026-12-09T19:03:11Z
 TR38_flight_dry_skin_paper  media_id=18165782260498281  comment=ok  2026-12-10T08:16:55Z
+CR29_barrier_repair_paper  media_id=17906683932609372  comment=ok  2026-12-11T01:42:14Z
