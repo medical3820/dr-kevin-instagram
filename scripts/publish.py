@@ -15,7 +15,7 @@ Instagram 캐러셀 발행 스크립트 (Instagram API with Instagram Login)
 
 릴스(post.json 에 "video" 가 있으면):
   영상·커버 URL 확인 -> REELS 컨테이너(video_url) -> 폴링(최대 10분)
-  -> 인스타가 영상을 못 가져가 ERROR 가 나면 같은 파일을 직접 업로드(resumable)로 한 번 더
+  -> 인스타 처리 ERROR 가 나면 90초 뒤 같은 video_url 로 새 컨테이너 2번 더 -> 그래도 안 되면 직접 업로드(resumable)
   -> 이후 발행·첫 댓글·기록은 캐러셀과 동일
 
 필요 환경변수:
@@ -237,9 +237,21 @@ def reel_container(folder, post):
     err = wait_finished(cid, attempts=60, interval=10, fatal=False)
     if err is None:
         return cid
-    print("  video_url 방식 실패 (%s) — 파일 직접 업로드로 재시도합니다." % err)
+    # --- 3. 같은 video_url 로 새 컨테이너 재시도 ------------------------------
+    # 2026-12-15 CR37: 인스타 쪽 처리 오류(ERROR)는 일시적이었다(같은 파일이 수동 재실행에서 바로 성공).
+    # graph.instagram.com 은 upload_type=resumable 을 받지 않아("video_url is required") 직접 업로드는
+    # 이 경로에서 성공한 적이 없다 → 잠시 기다렸다 새 컨테이너를 만드는 것을 먼저 2번 시도한다.
+    for attempt in (1, 2):
+        print("  video_url 방식 실패 (%s) — 90초 뒤 새 컨테이너로 재시도 %d/2" % (err, attempt))
+        time.sleep(90)
+        cid = _request("POST", "%s/media" % IG_USER_ID, dict(base, video_url=video_url))["id"]
+        print("  릴스 컨테이너 %s <- video_url (재시도 %d)" % (cid, attempt))
+        err = wait_finished(cid, attempts=60, interval=10, fatal=False)
+        if err is None:
+            return cid
+    print("  video_url 재시도도 실패 (%s) — 마지막으로 파일 직접 업로드를 시도합니다." % err)
 
-    # --- 3. 직접 업로드 (resumable) ------------------------------------------
+    # --- 4. 직접 업로드 (resumable, 마지막 수단) --------------------------------
     r = _request("POST", "%s/media" % IG_USER_ID, dict(base, upload_type="resumable"))
     cid = r["id"]
     uri = r.get("uri") or "https://rupload.facebook.com/ig-api-upload/%s/%s" % (DEFAULT_VERSION, cid)
