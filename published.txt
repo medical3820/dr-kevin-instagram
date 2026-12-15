@@ -93,3 +93,4 @@ TR38_flight_dry_skin_paper  media_id=18165782260498281  comment=ok  2026-12-10T0
 CR29_barrier_repair_paper  media_id=17906683932609372  comment=ok  2026-12-11T01:42:14Z
 CR31_retinol_signs_paper  media_id=18142212088636200  comment=ok  2026-12-11T17:12:51Z
 CR36_car_window_uva  media_id=18138792424815478  comment=ok  2026-12-13T00:50:47Z
+CR37_three_habits_numbers  media_id=18079554389776590  comment=ok  2026-12-15T09:37:07Z
