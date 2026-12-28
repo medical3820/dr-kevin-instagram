@@ -64,3 +64,5 @@ CR38_scar_gel_6_months_paper
 CR39_wine_rosacea_paper
 CR40_lip_filler_trip_paper
 CR41_thread_lift_flight_paper
+MM01_new_year_lip_filler_cat
+MM02_passport_puffy_cat
