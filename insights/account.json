@@ -1,79 +1,47 @@
 {
- "collected_at": "2026-12-21T07:53Z",
+ "collected_at": "2026-12-28T08:52Z",
  "profile": {
   "username": "dr.kevin.kim",
-  "followers_count": 1440,
-  "follows_count": 5,
-  "media_count": 57,
+  "followers_count": 1437,
+  "follows_count": 6,
+  "media_count": 56,
   "id": "27090417380634133"
  },
  "account": {
   "최근 14일": {
-   "reach": 6580,
-   "views": 8324,
-   "accounts_engaged": 80,
-   "total_interactions": 106,
+   "reach": 3461,
+   "views": 4122,
+   "accounts_engaged": 35,
+   "total_interactions": 46,
    "profile_links_taps": 0,
    "follows_and_unfollows": {
     "total": null,
     "by": {
      "FOLLOWER": 26,
-     "NON_FOLLOWER": 29
+     "NON_FOLLOWER": 32
     }
    },
-   "saves": 37,
-   "shares": 16
+   "saves": 13,
+   "shares": 2
   },
   "그 전 14일": {
-   "reach": 8383,
-   "views": 10269,
-   "accounts_engaged": 77,
-   "total_interactions": 120,
+   "reach": 9366,
+   "views": 12170,
+   "accounts_engaged": 111,
+   "total_interactions": 160,
    "profile_links_taps": 0,
    "follows_and_unfollows": {
     "total": null,
     "by": {
-     "FOLLOWER": 27,
-     "NON_FOLLOWER": 83
+     "FOLLOWER": 31,
+     "NON_FOLLOWER": 46
     }
    },
-   "saves": 23,
-   "shares": 12
+   "saves": 43,
+   "shares": 26
   }
  },
  "follower_daily": [
-  [
-   "2026-11-22T08",
-   1
-  ],
-  [
-   "2026-11-23T08",
-   2
-  ],
-  [
-   "2026-11-24T08",
-   2
-  ],
-  [
-   "2026-11-25T08",
-   0
-  ],
-  [
-   "2026-11-26T08",
-   1
-  ],
-  [
-   "2026-11-27T08",
-   1
-  ],
-  [
-   "2026-11-28T08",
-   2
-  ],
-  [
-   "2026-11-29T08",
-   3
-  ],
   [
    "2026-11-30T08",
    3
@@ -156,6 +124,38 @@
   ],
   [
    "2026-12-20T08",
+   3
+  ],
+  [
+   "2026-12-21T08",
+   2
+  ],
+  [
+   "2026-12-22T08",
+   2
+  ],
+  [
+   "2026-12-23T08",
+   3
+  ],
+  [
+   "2026-12-24T08",
+   4
+  ],
+  [
+   "2026-12-25T08",
+   2
+  ],
+  [
+   "2026-12-26T08",
+   2
+  ],
+  [
+   "2026-12-27T08",
+   0
+  ],
+  [
+   "2026-12-28T08",
    0
   ]
  ],
@@ -163,11 +163,11 @@
   "country": [
    [
     "IN",
-    518
+    513
    ],
    [
     "KR",
-    292
+    290
    ],
    [
     "US",
@@ -187,7 +187,7 @@
    ],
    [
     "PK",
-    19
+    22
    ],
    [
     "PH",
@@ -234,10 +234,6 @@
     8
    ],
    [
-    "IQ",
-    8
-   ],
-   [
     "TR",
     8
    ],
@@ -246,15 +242,23 @@
     7
    ],
    [
-    "RW",
-    6
+    "IQ",
+    7
    ],
    [
     "MX",
     6
    ],
    [
+    "RW",
+    5
+   ],
+   [
     "UA",
+    5
+   ],
+   [
+    "AE",
     5
    ],
    [
@@ -264,10 +268,6 @@
    [
     "AO",
     5
-   ],
-   [
-    "AE",
-    4
    ],
    [
     "AF",
@@ -310,7 +310,19 @@
     2
    ],
    [
+    "JO",
+    2
+   ],
+   [
     "DO",
+    2
+   ],
+   [
+    "SA",
+    2
+   ],
+   [
+    "UG",
     2
    ],
    [
@@ -318,7 +330,7 @@
     2
    ],
    [
-    "CM",
+    "MM",
     2
    ],
    [
@@ -328,32 +340,20 @@
    [
     "MY",
     2
-   ],
-   [
-    "AR",
-    2
-   ],
-   [
-    "ZM",
-    2
-   ],
-   [
-    "LK",
-    2
    ]
   ],
   "age": [
    [
     "25-34",
-    513
+    508
    ],
    [
     "18-24",
-    419
+    421
    ],
    [
     "35-44",
-    252
+    254
    ],
    [
     "45-54",
@@ -361,7 +361,7 @@
    ],
    [
     "13-17",
-    91
+    87
    ],
    [
     "55-64",
@@ -375,15 +375,15 @@
   "gender": [
    [
     "U",
-    927
+    925
    ],
    [
     "M",
-    297
+    295
    ],
    [
     "F",
-    214
+    213
    ]
   ]
  },
@@ -391,42 +391,30 @@
   "country": [
    [
     "IN",
-    78
+    71
    ],
    [
     "US",
-    52
-   ],
-   [
-    "PH",
-    8
-   ],
-   [
-    "NP",
-    7
-   ],
-   [
-    "PK",
-    7
-   ],
-   [
-    "TR",
-    5
+    15
    ],
    [
     "AE",
+    5
+   ],
+   [
+    "NP",
     4
    ],
    [
-    "ID",
-    3
+    "PH",
+    4
    ],
    [
-    "EG",
-    3
+    "PK",
+    4
    ],
    [
-    "MY",
+    "TR",
     3
    ],
    [
@@ -434,11 +422,11 @@
     2
    ],
    [
-    "PT",
+    "ID",
     2
    ],
    [
-    "SG",
+    "CA",
     2
    ],
    [
@@ -446,15 +434,27 @@
     2
    ],
    [
-    "IR",
-    2
-   ],
-   [
     "IT",
     2
    ],
    [
+    "CZ",
+    2
+   ],
+   [
+    "PT",
+    1
+   ],
+   [
+    "NZ",
+    1
+   ],
+   [
     "SA",
+    1
+   ],
+   [
+    "SG",
     1
    ],
    [
@@ -482,11 +482,19 @@
     1
    ],
    [
-    "CA",
+    "GH",
     1
    ],
    [
-    "GH",
+    "EG",
+    1
+   ],
+   [
+    "IL",
+    1
+   ],
+   [
+    "SY",
     1
    ],
    [
@@ -494,11 +502,19 @@
     1
    ],
    [
+    "IR",
+    1
+   ],
+   [
     "GR",
     1
    ],
    [
-    "ES",
+    "KW",
+    1
+   ],
+   [
+    "MY",
     1
    ],
    [
@@ -518,15 +534,15 @@
     1
    ],
    [
-    "CZ",
-    1
-   ],
-   [
     "BA",
     1
    ],
    [
-    "TW",
+    "PR",
+    0
+   ],
+   [
+    "FR",
     0
    ],
    [
@@ -534,27 +550,7 @@
     0
    ],
    [
-    "SD",
-    0
-   ],
-   [
-    "SE",
-    0
-   ],
-   [
-    "KE",
-    0
-   ],
-   [
-    "IL",
-    0
-   ],
-   [
-    "ZA",
-    0
-   ],
-   [
-    "CO",
+    "MN",
     0
    ],
    [
@@ -562,7 +558,11 @@
     0
    ],
    [
-    "RO",
+    "PL",
+    0
+   ],
+   [
+    "NL",
     0
    ],
    [
@@ -573,61 +573,84 @@
   "age": [
    [
     "18-24",
-    107
+    81
    ],
    [
     "25-34",
-    52
+    47
    ],
    [
     "35-44",
-    20
+    9
    ],
    [
     "45-54",
-    12
-   ],
-   [
-    "55-64",
-    7
-   ],
-   [
-    "13-17",
-    1
+    4
    ],
    [
     "65+",
     1
+   ],
+   [
+    "13-17",
+    0
+   ],
+   [
+    "55-64",
+    0
    ]
   ]
  },
- "online_followers": {
-  "0": 134,
-  "1": 126,
-  "2": 121,
-  "3": 121,
-  "4": 136,
-  "5": 152,
-  "6": 164,
-  "7": 152,
-  "8": 153,
-  "9": 140,
-  "10": 139,
-  "11": 135,
-  "12": 127,
-  "13": 124,
-  "14": 135,
-  "15": 133,
-  "16": 132,
-  "17": 149,
-  "18": 143,
-  "19": 148,
-  "20": 147,
-  "21": 149,
-  "22": 137,
-  "23": 141
- },
+ "online_followers": {},
  "media": [
+  {
+   "id": "18080846999777424",
+   "date": "2026-12-27",
+   "kind": "R",
+   "folder": "CR41_thread_lift_flight_paper",
+   "first_line": "how long does thread lift swelling last?",
+   "permalink": "https://www.instagram.com/reel/DhdW7aNuuW-/",
+   "views": 149,
+   "reach": 137,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4178,
+   "reels_skip_rate": 75
+  },
+  {
+   "id": "18199833892410640",
+   "date": "2026-12-23",
+   "kind": "R",
+   "folder": "CR40_lip_filler_trip_paper",
+   "first_line": "how long does lip filler last?",
+   "permalink": "https://www.instagram.com/reel/DhTNaIahp1x/",
+   "views": 484,
+   "reach": 438,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 7355,
+   "reels_skip_rate": 55.4
+  },
+  {
+   "id": "17913591744332356",
+   "date": "2026-12-21",
+   "kind": "R",
+   "folder": "CR39_wine_rosacea_paper",
+   "first_line": "does wine cause rosacea? white or red?",
+   "permalink": "https://www.instagram.com/reel/DhN_ssYhr4T/",
+   "views": 1153,
+   "reach": 982,
+   "likes": 8,
+   "comments": 1,
+   "saved": 1,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 7041,
+   "reels_skip_rate": 43.8
+  },
   {
    "id": "18109442348339757",
    "date": "2026-12-18",
@@ -635,14 +658,14 @@
    "folder": "CR38_scar_gel_6_months_paper",
    "first_line": "how long should you use silicone scar gel?",
    "permalink": "https://www.instagram.com/reel/DhGc8ikt_cs/",
-   "views": 1011,
-   "reach": 890,
-   "likes": 4,
+   "views": 1025,
+   "reach": 902,
+   "likes": 5,
    "comments": 1,
    "saved": 7,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6755,
-   "reels_skip_rate": 55.2
+   "ig_reels_avg_watch_time": 6778,
+   "reels_skip_rate": 55.1
   },
   {
    "id": "18079554389776590",
@@ -651,13 +674,13 @@
    "folder": "CR37_three_habits_numbers",
    "first_line": "does drinking raise your rosacea risk?",
    "permalink": "https://www.instagram.com/reel/Dg9uLmDtFDD/",
-   "views": 1183,
-   "reach": 1053,
+   "views": 1185,
+   "reach": 1056,
    "likes": 3,
    "comments": 1,
    "saved": 5,
    "shares": 1,
-   "ig_reels_avg_watch_time": 5152,
+   "ig_reels_avg_watch_time": 5141,
    "reels_skip_rate": 62
   },
   {
@@ -683,14 +706,14 @@
    "folder": "CR31_retinol_signs_paper",
    "first_line": "is peeling from retinol normal?",
    "permalink": "https://www.instagram.com/reel/Dg0PKBah6F8/",
-   "views": 1216,
-   "reach": 1053,
+   "views": 1217,
+   "reach": 1054,
    "likes": 2,
    "comments": 1,
    "saved": 9,
    "shares": 3,
-   "ig_reels_avg_watch_time": 5874,
-   "reels_skip_rate": 59.4
+   "ig_reels_avg_watch_time": 5872,
+   "reels_skip_rate": 59.3
   },
   {
    "id": "17906683932609372",
@@ -699,14 +722,14 @@
    "folder": "CR29_barrier_repair_paper",
    "first_line": "how long does a damaged skin barrier take to heal?",
    "permalink": "https://www.instagram.com/reel/DgykqMKBqHo/",
-   "views": 1261,
-   "reach": 1096,
+   "views": 1265,
+   "reach": 1099,
    "likes": 3,
    "comments": 3,
    "saved": 5,
    "shares": 2,
-   "ig_reels_avg_watch_time": 8131,
-   "reels_skip_rate": 64.6
+   "ig_reels_avg_watch_time": 8135,
+   "reels_skip_rate": 64.5
   },
   {
    "id": "18165782260498281",
@@ -731,14 +754,14 @@
    "folder": "CR32_sugar_acne_paper",
    "first_line": "dessert last night, breakout today?",
    "permalink": "https://www.instagram.com/reel/DgvSNYdBK73/",
-   "views": 1049,
-   "reach": 828,
-   "likes": 4,
+   "views": 1056,
+   "reach": 831,
+   "likes": 3,
    "comments": 1,
    "saved": 8,
    "shares": 2,
-   "ig_reels_avg_watch_time": 6132,
-   "reels_skip_rate": 51.4
+   "ig_reels_avg_watch_time": 6207,
+   "reels_skip_rate": 51.2
   },
   {
    "id": "18148637068606565",
@@ -753,7 +776,7 @@
    "comments": 1,
    "saved": 1,
    "shares": 5,
-   "ig_reels_avg_watch_time": 5759,
+   "ig_reels_avg_watch_time": 5763,
    "reels_skip_rate": 66.8
   },
   {
@@ -843,14 +866,14 @@
    "folder": "TR43_winter_flaky_face_paper",
    "first_line": "flaky nose every winter? it may not be just dry skin",
    "permalink": "https://www.instagram.com/reel/Dggr2c8Cmlh/",
-   "views": 587,
-   "reach": 520,
+   "views": 591,
+   "reach": 524,
    "likes": 1,
    "comments": 1,
    "saved": 2,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6325,
-   "reels_skip_rate": 49.4
+   "ig_reels_avg_watch_time": 6312,
+   "reels_skip_rate": 49.6
   },
   {
    "id": "18138396649769648",
@@ -1003,14 +1026,14 @@
    "folder": "TR23_hand_moisturizer",
    "first_line": "washing your hands 15 times a day?",
    "permalink": "https://www.instagram.com/reel/DgOpZOpqDDf/",
-   "views": 159,
-   "reach": 141,
+   "views": 160,
+   "reach": 142,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 4496,
-   "reels_skip_rate": 67.6
+   "ig_reels_avg_watch_time": 4479,
+   "reels_skip_rate": 67.8
   },
   {
    "id": "17912597574596106",
@@ -1051,13 +1074,13 @@
    "folder": "CR15_sleep_wrinkles",
    "first_line": "do sleep lines count as wrinkles?",
    "permalink": "https://www.instagram.com/reel/DgGIg3QDDEf/",
-   "views": 1331,
+   "views": 1332,
    "reach": 1155,
    "likes": 11,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 8730,
+   "ig_reels_avg_watch_time": 8725,
    "reels_skip_rate": 37.1
   },
   {
@@ -1067,13 +1090,13 @@
    "folder": "CR14_ice_water_pores",
    "first_line": "does ice water close your pores?",
    "permalink": "https://www.instagram.com/reel/DgDc9I5jWp1/",
-   "views": 1457,
-   "reach": 1226,
+   "views": 1458,
+   "reach": 1227,
    "likes": 5,
    "comments": 1,
    "saved": 1,
    "shares": 0,
-   "ig_reels_avg_watch_time": 8860,
+   "ig_reels_avg_watch_time": 8854,
    "reels_skip_rate": 37.4
   },
   {
@@ -1083,8 +1106,8 @@
    "folder": "C36_salicylic_acid_evidence",
    "first_line": "does salicylic acid actually work for acne?",
    "permalink": "https://www.instagram.com/p/DgBDoisG8AV/",
-   "views": 26,
-   "reach": 13,
+   "views": 27,
+   "reach": 14,
    "likes": 1,
    "comments": 1,
    "saved": 0,
@@ -1115,8 +1138,8 @@
    "folder": "C35_sunscreen_amount",
    "first_line": "how much sunscreen is enough?",
    "permalink": "https://www.instagram.com/p/Df274-Fj85E/",
-   "views": 57,
-   "reach": 26,
+   "views": 58,
+   "reach": 27,
    "likes": 1,
    "comments": 1,
    "saved": 0,
@@ -1195,14 +1218,14 @@
    "folder": "TT05_hot_water_wash",
    "first_line": "is washing your face with hot water bad?",
    "permalink": "https://www.instagram.com/reel/DflE6mwgaxU/",
-   "views": 1254,
-   "reach": 1093,
+   "views": 1260,
+   "reach": 1096,
    "likes": 9,
    "comments": 2,
    "saved": 2,
    "shares": 2,
-   "ig_reels_avg_watch_time": 9443,
-   "reels_skip_rate": 32.4
+   "ig_reels_avg_watch_time": 9435,
+   "reels_skip_rate": 32.5
   },
   {
    "id": "18016313720988825",
@@ -1212,7 +1235,7 @@
    "first_line": "what does a pimple patch actually do?",
    "permalink": "https://www.instagram.com/p/DfkxLCKmSZG/",
    "views": 74,
-   "reach": 57,
+   "reach": 58,
    "likes": 3,
    "comments": 1,
    "saved": 0,
@@ -1275,13 +1298,13 @@
    "folder": "TT02_face_wash_frequency",
    "first_line": "does washing your face more help acne?",
    "permalink": "https://www.instagram.com/reel/DfVbgkdjnjd/",
-   "views": 16274,
-   "reach": 14114,
-   "likes": 309,
+   "views": 16277,
+   "reach": 14117,
+   "likes": 308,
    "comments": 14,
    "saved": 133,
    "shares": 63,
-   "ig_reels_avg_watch_time": 12572,
+   "ig_reels_avg_watch_time": 12571,
    "reels_skip_rate": 29.7
   },
   {
@@ -1372,7 +1395,7 @@
    "first_line": "does a pimple patch work on every spot?",
    "permalink": "https://www.instagram.com/reel/DfCwKL_n1Y9/",
    "views": 1459,
-   "reach": 1238,
+   "reach": 1240,
    "likes": 11,
    "comments": 1,
    "saved": 3,
@@ -1404,7 +1427,7 @@
    "first_line": "are the dots on my nose blackheads or sebaceous filaments?",
    "permalink": "https://www.instagram.com/p/De-BnToGUTN/",
    "views": 61,
-   "reach": 53,
+   "reach": 61,
    "likes": 2,
    "comments": 1,
    "saved": 0,
@@ -1467,13 +1490,13 @@
    "folder": "CR07_nose_dots",
    "first_line": "are the dots on my nose blackheads?",
    "permalink": "https://www.instagram.com/reel/DewzJATEd8i/",
-   "views": 1637,
+   "views": 1638,
    "reach": 1368,
    "likes": 19,
    "comments": 1,
    "saved": 0,
    "shares": 3,
-   "ig_reels_avg_watch_time": 10535,
+   "ig_reels_avg_watch_time": 10529,
    "reels_skip_rate": 32
   },
   {
@@ -1707,14 +1730,14 @@
    "folder": "CR04_gua_sha",
    "first_line": "does gua sha actually lift your face?",
    "permalink": "https://www.instagram.com/reel/DeMeHHVEmhD/",
-   "views": 358,
-   "reach": 299,
+   "views": 359,
+   "reach": 300,
    "likes": 2,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 7172,
-   "reels_skip_rate": 44.3
+   "ig_reels_avg_watch_time": 7153,
+   "reels_skip_rate": 44.4
   },
   {
    "id": "18060706637632524",
@@ -2093,7 +2116,7 @@
    "permalink": "https://www.instagram.com/p/DdHhHPRj_2k/",
    "views": 607,
    "reach": 555,
-   "likes": 89,
+   "likes": 88,
    "comments": 1,
    "saved": 0,
    "shares": 0,
@@ -2237,7 +2260,7 @@
    "permalink": "https://www.instagram.com/p/DcTgKD5Dnsm/",
    "views": 588,
    "reach": 556,
-   "likes": 210,
+   "likes": 208,
    "comments": 5,
    "saved": 0,
    "shares": 0,
@@ -2253,7 +2276,7 @@
    "permalink": "https://www.instagram.com/p/DcOWmIrjwvD/",
    "views": 121,
    "reach": 93,
-   "likes": 33,
+   "likes": 34,
    "comments": 1,
    "saved": 0,
    "shares": 0,
@@ -2301,7 +2324,7 @@
    "permalink": "https://www.instagram.com/p/Db-sC3CicHR/",
    "views": 284,
    "reach": 233,
-   "likes": 94,
+   "likes": 93,
    "comments": 1,
    "saved": 1,
    "shares": 0,
@@ -2317,7 +2340,7 @@
    "permalink": "https://www.instagram.com/p/Db5ie_MFNdE/",
    "views": 133,
    "reach": 112,
-   "likes": 43,
+   "likes": 42,
    "comments": 2,
    "saved": 1,
    "shares": 1,
