@@ -99,3 +99,4 @@ CR39_wine_rosacea_paper  media_id=17913591744332356  comment=ok  2026-12-21T17:1
 CR40_lip_filler_trip_paper  media_id=18199833892410640  comment=ok  2026-12-23T17:54:04Z
 CR41_thread_lift_flight_paper  media_id=18080846999777424  comment=ok  2026-12-27T16:29:38Z
 MM01_new_year_lip_filler_cat  media_id=17956487577055736  comment=ok  2026-12-30T18:17:12Z
+CR43_filler_stays_paper  media_id=18126942014473593  comment=ok  2026-12-31T19:47:45Z
